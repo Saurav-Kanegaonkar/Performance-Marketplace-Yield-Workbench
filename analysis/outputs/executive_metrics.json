@@ -1,0 +1,29 @@
+{
+  "source_rows": {
+    "campaign_spend.csv": 2160,
+    "competitive_benchmarks.csv": 288,
+    "consumer_sessions.csv": 6480,
+    "lead_outcomes.csv": 6480,
+    "partner_quality_events.csv": 2160
+  },
+  "total_source_rows": 17568,
+  "total_spend_usd": 2146927.95,
+  "total_estimated_revenue_usd": 2881397.19,
+  "overall_roas": 1.342,
+  "qualified_leads": 45822,
+  "overall_match_rate": 0.4296,
+  "anomaly_days": 379,
+  "estimated_anomaly_exposure_usd": 217620.1,
+  "top_growth_segment": {
+    "vertical": "Personal Finance",
+    "channel": "SEO Partner",
+    "segment": "High Intent"
+  },
+  "top_growth_segment_match_lift": 0.0671,
+  "predictive_baseline": {
+    "holdout_rows": 472,
+    "next_day_qualified_lead_mae": 6.27,
+    "naive_same_day_mae": 7.1,
+    "mae_improvement_vs_naive": 0.1167
+  }
+}
